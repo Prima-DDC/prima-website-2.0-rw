@@ -61,7 +61,7 @@ export function renderDocCell(key: DocColumnKey, doc: DocListRow): ReactNode {
       return dateTime(doc.updated_at);
     case "total": {
       const total = documentTotal(doc.doc_type as DocType, data);
-      return total != null ? formatMoney(total, String(data.currency ?? "GHS")) : "";
+      return total != null ? formatMoney(total, String(data.currency ?? "RWF")) : "";
     }
     case "reviewer":
       return personName(doc.reviewer ?? null);

@@ -35,9 +35,9 @@ export async function Footer() {
     { href: "/contact", label: tNav("contact") },
   ];
 
-  // The footer shows a single point of contact (the Accra office) to avoid the
-  // impression of multiple outlets; the full list lives on the contact page.
-  const footerOffices = offices.filter((o) => o.slug === "ghana-accra");
+  // The footer shows a single point of contact (the Kigali office); the full
+  // list lives on the contact page.
+  const footerOffices = offices.filter((o) => o.slug === "rwanda-kigali");
 
   const socials = [
     { href: settings.socials.linkedin, label: "LinkedIn", Icon: LinkedinIcon },

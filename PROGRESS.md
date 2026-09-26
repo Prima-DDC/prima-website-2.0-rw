@@ -330,6 +330,18 @@ Verified: tsc, ESLint (0 warnings), and a clean `next build` all pass (the new r
 
 Follow-up (same day): My Documents now offers and defaults to a Submitted by column, and the catalog was expanded to cover every displayable `ops_documents` field (Type, Submitted by, Status, Submitted, Last updated, Total, Reviewed by, Review comment, Payment, Paid on, Payment reference; plus computed Awaiting on the portal approvals view and Sign-offs on the admin view). A shared `doc-cell.tsx` module (`DOC_LIST_SELECT` + `renderDocCell` + `DocListRow`) now backs all three list pages with one select (joining submitter and reviewer profiles) and one renderer; each page keeps only its computed column inline. Payment columns render only for money document types. A 10-check E2E confirmed the default, full catalog coverage per view, catalog-ordered resolution, and RLS round-trip.
 
+## Phase 22 (2026-09-26): Rwanda branch configuration + file attachments (DONE)
+
+This repository is the Rwanda branch deployment. Two changes.
+
+1. Rwanda branch configuration. The app now targets its own Supabase project (`cvnisbnomfkisrwtrevl`): `.env.local` repointed (URL, anon, service, DB pooler in eu-central-1, access token) and `next.config.ts` image host updated to the RW project. All migrations (`0001`-`0019`) were applied to the fresh RW database and content was seeded. Rwanda defaults throughout: currency defaults to RWF (config currency order, OpsForm, DocDetails, doc-cell, accounting fallbacks); the contact/footer office is Kigali only (`offices.ts` reduced to the Kigali office, footer filter updated); marketing copy across `blocks.ts`, `seo.ts`, and `services.ts` is Rwanda-focused (27 phrase replacements removing Ghana/Accra office framing); the notification email footer and header ("PRIMA RWANDA WORKSPACE") and the document PDF footer read "Kigali, Rwanda"; `SMTP_FROM` is "PRIMA Rwanda Workspace". The LocalBusiness schema already derives country RW from the Kigali slug.
+
+2. File attachments on Fund and Field Expenses requests (ported from the Ghana repo, identical implementation). Private `ops-attachments` bucket (migration `0019`), server-side upload/validation with a cybersecurity blocklist (executables, scripts, installers, HTML/SVG) enforced by final extension, 10 MB/file and 24 MB/submission limits, signed-URL downloads, `OpsForm` upload control with a removable list, `DocDetails`/PDF listing, and full create/edit/delete lifecycle. See the Ghana repo's Phase 22 for the full component list.
+
+Verified: tsc, ESLint (0 warnings), clean build; em-dash grep 0; all 19 migrations applied to the RW DB and content seeded (1 office, Kigali). A throwaway end-to-end run against the RW project (22 checks, cleaned up) confirmed the RW connection, Kigali-only office, the security blocklist and schema, the private bucket and signed-URL download, and a real RLS RWF fund request carrying attachment metadata with a Rwanda document number.
+
+Follow-up manual step: create the RW workspace admin (`npm run create-admin`) and set the real RW site domain in `NEXT_PUBLIC_SITE_URL` / Supabase Auth redirect URLs before go-live.
+
 ## Remaining manual steps (need account access)
 
 1. Push to GitHub and import into Vercel; set env vars (see README) and deploy.

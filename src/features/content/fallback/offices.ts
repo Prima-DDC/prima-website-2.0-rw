@@ -2,30 +2,8 @@ import type { Office } from "../types";
 
 export const OFFICES: Office[] = [
   {
-    slug: "ghana-accra",
-    sort: 1,
-    phone: "+233 50 051 1996",
-    whatsapp: "+233500511996",
-    email: "info@primaddc.com",
-    mapUrl: null,
-    t: {
-      en: {
-        name: "Ghana, Accra",
-        addressLines: ["Lartebiokorshie, Accra", "Greater Accra Region, Ghana"],
-      },
-      fr: {
-        name: "Ghana, Accra",
-        addressLines: ["Lartebiokorshie, Accra", "Région du Grand Accra, Ghana"],
-      },
-      es: {
-        name: "Ghana, Accra",
-        addressLines: ["Lartebiokorshie, Accra", "Región del Gran Accra, Ghana"],
-      },
-    },
-  },
-  {
     slug: "rwanda-kigali",
-    sort: 2,
+    sort: 1,
     phone: "+250 795 590 285",
     whatsapp: "+250795590285",
     email: "info.rw@primaddc.com",

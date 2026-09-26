@@ -276,7 +276,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
         {
           value: "3",
           connector: "offices",
-          description: "across Ghana and Rwanda, with reach across the region",
+          description: "across Rwanda, with reach across the region",
         },
         {
           value: "3",
@@ -317,7 +317,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
         {
           value: "3",
           connector: "bureaux",
-          description: "au Ghana et au Rwanda, avec une portée régionale",
+          description: "au Rwanda, avec une portée régionale",
         },
         {
           value: "3",
@@ -358,7 +358,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
         {
           value: "3",
           connector: "oficinas",
-          description: "en Ghana y Ruanda, con alcance regional",
+          description: "en Ruanda, con alcance regional",
         },
         {
           value: "3",
@@ -578,7 +578,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
         {
           question: "Where does PRIMA operate?",
           answer:
-            "We operate from offices in Ghana (Accra) and Rwanda (Kigali), with investigative reach across African markets through vetted, directly managed resources rather than uncontrolled subcontractors.",
+            "We operate from our office in Kigali, Rwanda, with investigative reach across African markets through vetted, directly managed resources rather than uncontrolled subcontractors.",
         },
         {
           question: "Can PRIMA's findings be used in court or before regulators?",
@@ -603,7 +603,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
         {
           question: "Où PRIMA opère-t-elle ?",
           answer:
-            "Nous opérons depuis nos bureaux au Ghana (Accra) et au Rwanda (Kigali), avec une portée d'investigation sur les marchés africains grâce à des ressources vérifiées et gérées directement, plutôt que des sous-traitants non contrôlés.",
+            "Nous opérons depuis notre bureau à Kigali, au Rwanda, avec une portée d'investigation sur les marchés africains grâce à des ressources vérifiées et gérées directement, plutôt que des sous-traitants non contrôlés.",
         },
         {
           question:
@@ -629,7 +629,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
         {
           question: "¿Dónde opera PRIMA?",
           answer:
-            "Operamos desde oficinas en Ghana (Accra) y Ruanda (Kigali), con alcance investigativo en los mercados africanos mediante recursos verificados y gestionados directamente, en lugar de subcontratistas sin control.",
+            "Operamos desde nuestra oficina en Kigali, Ruanda, con alcance investigativo en los mercados africanos mediante recursos verificados y gestionados directamente, en lugar de subcontratistas sin control.",
         },
         {
           question:
@@ -697,7 +697,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
       kicker: "Regional Coverage",
       title: "The PRIMA Network",
       paragraphs: [
-        "PRIMA operates directly from offices in Ghana and Rwanda, with on-ground investigators and analysts who understand local regulatory environments, languages, and business cultures, not subcontracted intermediaries.",
+        "PRIMA operates directly from its office in Kigali, Rwanda, with on-ground investigators and analysts who understand local regulatory environments, languages, and business cultures, not subcontracted intermediaries.",
         "This means faster fieldwork, more reliable source verification, and findings that account for local context a fly-in team would miss, delivered against the same evidentiary and reporting standards international clients expect.",
       ],
     },
@@ -705,7 +705,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
       kicker: "Couverture régionale",
       title: "Le réseau PRIMA",
       paragraphs: [
-        "PRIMA opère directement depuis ses bureaux au Ghana et au Rwanda, avec des enquêteurs et analystes de terrain qui comprennent les environnements réglementaires, les langues et les cultures d'affaires locales, et non des intermédiaires sous-traités.",
+        "PRIMA opère directement depuis son bureau à Kigali, au Rwanda, avec des enquêteurs et analystes de terrain qui comprennent les environnements réglementaires, les langues et les cultures d'affaires locales, et non des intermédiaires sous-traités.",
         "Cela signifie un travail de terrain plus rapide, une vérification des sources plus fiable et des conclusions qui tiennent compte du contexte local qu'une équipe de passage manquerait, le tout selon les mêmes standards probatoires et de reporting attendus par les clients internationaux.",
       ],
     },
@@ -713,7 +713,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
       kicker: "Cobertura regional",
       title: "La red PRIMA",
       paragraphs: [
-        "PRIMA opera directamente desde oficinas en Ghana y Ruanda, con investigadores y analistas sobre el terreno que entienden los entornos regulatorios, los idiomas y las culturas de negocio locales, no intermediarios subcontratados.",
+        "PRIMA opera directamente desde su oficina en Kigali, Ruanda, con investigadores y analistas sobre el terreno que entienden los entornos regulatorios, los idiomas y las culturas de negocio locales, no intermediarios subcontratados.",
         "Esto significa trabajo de campo más rápido, verificación de fuentes más fiable y hallazgos que consideran el contexto local que un equipo visitante pasaría por alto, con los mismos estándares probatorios y de reporte que esperan los clientes internacionales.",
       ],
     },
@@ -725,7 +725,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
       items: [
         {
           title: "Direct on-ground presence",
-          body: "Offices in Accra and Kigali with directly managed investigators and analysts, not uncontrolled subcontractors.",
+          body: "Office in Kigali with directly managed investigators and analysts, not uncontrolled subcontractors.",
         },
         {
           title: "Language coverage",
@@ -746,7 +746,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
       items: [
         {
           title: "Présence directe sur le terrain",
-          body: "Des bureaux à Accra et Kigali avec des enquêteurs et analystes gérés directement, et non des sous-traitants non contrôlés.",
+          body: "Un bureau à Kigali avec des enquêteurs et analystes gérés directement, et non des sous-traitants non contrôlés.",
         },
         {
           title: "Couverture linguistique",
@@ -767,7 +767,7 @@ export const CONTENT_BLOCKS: ContentBlockRow[] = [
       items: [
         {
           title: "Presencia directa sobre el terreno",
-          body: "Oficinas en Accra y Kigali con investigadores y analistas gestionados directamente, no subcontratistas sin control.",
+          body: "Oficina en Kigali con investigadores y analistas gestionados directamente, no subcontratistas sin control.",
         },
         {
           title: "Cobertura de idiomas",

@@ -86,7 +86,7 @@ export default async function AccountingPage({
         <Field label="Currency">
           <select name="currency" defaultValue={filters.currency ?? ""} className={inputClass}>
             <option value="">All</option>
-            {["GHS", "RWF", "USD", "EUR"].map((c) => (
+            {["RWF", "GHS", "USD", "EUR"].map((c) => (
               <option key={c} value={c}>{c}</option>
             ))}
           </select>
@@ -135,7 +135,7 @@ export default async function AccountingPage({
                     <td className="px-4 py-3 text-navy">{r.typeLabel}</td>
                     <td className="px-4 py-3 text-slate-body">{r.submitter}</td>
                     <td className="px-4 py-3 text-right font-semibold text-navy">
-                      {formatMoney(r.amount, r.currency || "GHS")}
+                      {formatMoney(r.amount, r.currency || "RWF")}
                     </td>
                     <td className="px-4 py-3">
                       <StatusBadge status={r.status as DocStatus} />
@@ -198,9 +198,9 @@ function SummaryCard({
                 <p className="text-xs text-slate-body">{b.count} approved</p>
               </div>
               <div className="mt-3 grid grid-cols-3 gap-2 text-center">
-                <Metric label="Approved" value={formatMoney(b.approved, b.currency || "GHS")} />
-                <Metric label={paidLabel} value={formatMoney(b.paid, b.currency || "GHS")} />
-                <Metric label="Outstanding" value={formatMoney(b.outstanding, b.currency || "GHS")} warn={b.outstanding > 0} />
+                <Metric label="Approved" value={formatMoney(b.approved, b.currency || "RWF")} />
+                <Metric label={paidLabel} value={formatMoney(b.paid, b.currency || "RWF")} />
+                <Metric label="Outstanding" value={formatMoney(b.outstanding, b.currency || "RWF")} warn={b.outstanding > 0} />
               </div>
             </div>
           ))}

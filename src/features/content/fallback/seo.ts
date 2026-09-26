@@ -92,17 +92,17 @@ export const PAGE_SEO: PageSeo[] = [
       en: {
         title: "Regional Coverage, The PRIMA Network | PRIMA Due Diligence Consult",
         description:
-          "Genuine on-ground presence in Ghana and Rwanda with directly managed investigators, local regulatory fluency, and one quality standard across African markets.",
+          "Genuine on-ground presence in Rwanda with directly managed investigators, local regulatory fluency, and one quality standard across African markets.",
       },
       fr: {
         title: "Couverture régionale, le réseau PRIMA | PRIMA Due Diligence Consult",
         description:
-          "Une présence réelle sur le terrain au Ghana et au Rwanda avec des enquêteurs gérés directement, une maîtrise réglementaire locale et un standard de qualité unique sur les marchés africains.",
+          "Une présence réelle sur le terrain au Rwanda avec des enquêteurs gérés directement, une maîtrise réglementaire locale et un standard de qualité unique sur les marchés africains.",
       },
       es: {
         title: "Cobertura regional, la red PRIMA | PRIMA Due Diligence Consult",
         description:
-          "Presencia real sobre el terreno en Ghana y Ruanda con investigadores gestionados directamente, fluidez regulatoria local y un único estándar de calidad en los mercados africanos.",
+          "Presencia real sobre el terreno en Ruanda con investigadores gestionados directamente, fluidez regulatoria local y un único estándar de calidad en los mercados africanos.",
       },
     },
   },
@@ -155,17 +155,17 @@ export const PAGE_SEO: PageSeo[] = [
       en: {
         title: "Contact | PRIMA Due Diligence Consult",
         description:
-          "Start a confidential conversation with PRIMA's team in Accra or Kigali. All enquiries answered within one business day.",
+          "Start a confidential conversation with PRIMA's team in Kigali. All enquiries answered within one business day.",
       },
       fr: {
         title: "Contact | PRIMA Due Diligence Consult",
         description:
-          "Engagez une conversation confidentielle avec l'équipe PRIMA à Accra ou Kigali. Toutes les demandes reçoivent une réponse sous un jour ouvré.",
+          "Engagez une conversation confidentielle avec l'équipe PRIMA à Kigali. Toutes les demandes reçoivent une réponse sous un jour ouvré.",
       },
       es: {
         title: "Contacto | PRIMA Due Diligence Consult",
         description:
-          "Inicie una conversación confidencial con el equipo de PRIMA en Accra o Kigali. Todas las consultas se responden en un día hábil.",
+          "Inicie una conversación confidencial con el equipo de PRIMA en Kigali. Todas las consultas se responden en un día hábil.",
       },
     },
   },

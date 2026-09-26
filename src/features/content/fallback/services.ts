@@ -498,7 +498,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "Regional expertise",
-            body: "On-ground investigative capability in Ghana and Rwanda, with reach across the region.",
+            body: "On-ground investigative capability in Rwanda, with reach across the region.",
           },
           {
             title: "Integrated forensic capability",
@@ -637,7 +637,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "Expertise régionale",
-            body: "Une capacité d'enquête sur le terrain au Ghana et au Rwanda, avec un rayonnement régional.",
+            body: "Une capacité d'enquête sur le terrain au Rwanda, avec un rayonnement régional.",
           },
           {
             title: "Capacité forensique intégrée",
@@ -776,7 +776,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "Experiencia regional",
-            body: "Capacidad investigativa sobre el terreno en Ghana y Ruanda, con alcance regional.",
+            body: "Capacidad investigativa sobre el terreno en Ruanda, con alcance regional.",
           },
           {
             title: "Capacidad forense integrada",
@@ -1261,7 +1261,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "African operating environments",
-            body: "Deep understanding of the markets where we work, with on-ground expertise in Ghana and Rwanda.",
+            body: "Deep understanding of the markets where we work, with on-ground expertise in Rwanda.",
           },
           {
             title: "Integrated capabilities",
@@ -1392,7 +1392,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "Environnements africains",
-            body: "Une compréhension fine des marchés où nous opérons, avec une expertise de terrain au Ghana et au Rwanda.",
+            body: "Une compréhension fine des marchés où nous opérons, avec une expertise de terrain au Rwanda.",
           },
           {
             title: "Capacités intégrées",
@@ -1523,7 +1523,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "Entornos operativos africanos",
-            body: "Conocimiento profundo de los mercados donde trabajamos, con experiencia sobre el terreno en Ghana y Ruanda.",
+            body: "Conocimiento profundo de los mercados donde trabajamos, con experiencia sobre el terreno en Ruanda.",
           },
           {
             title: "Capacidades integradas",
@@ -1621,7 +1621,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "On-ground reach",
-            body: "Field verification capability across Ghana and Rwanda, with regional reach.",
+            body: "Field verification capability across Rwanda, with regional reach.",
           },
           {
             title: "Forensic depth on demand",
@@ -1711,7 +1711,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "Présence sur le terrain",
-            body: "Une capacité de vérification de terrain au Ghana et au Rwanda, avec un rayonnement régional.",
+            body: "Une capacité de vérification de terrain au Rwanda, avec un rayonnement régional.",
           },
           {
             title: "Profondeur forensique à la demande",
@@ -1801,7 +1801,7 @@ export const SERVICES: Service[] = [
           },
           {
             title: "Alcance sobre el terreno",
-            body: "Capacidad de verificación de campo en Ghana y Ruanda, con alcance regional.",
+            body: "Capacidad de verificación de campo en Ruanda, con alcance regional.",
           },
           {
             title: "Profundidad forense a demanda",
