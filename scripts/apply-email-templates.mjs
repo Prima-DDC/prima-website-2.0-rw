@@ -8,22 +8,31 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 
 const token = process.env.SUPABASE_ACCESS_TOKEN;
-const ref = process.env.SUPABASE_PROJECT_REF ?? "iccbchzopnomagcqbhqe";
+const ref = process.env.SUPABASE_PROJECT_REF ?? "cvnisbnomfkisrwtrevl";
 if (!token) {
   console.error("SUPABASE_ACCESS_TOKEN is not set (see .env.local)");
   process.exit(1);
 }
 
+
+// Safety: never push this project's templates to a different Supabase project.
+const appUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
+if (appUrl && !appUrl.includes(ref)) {
+  console.error(
+    `Refusing to run: SUPABASE_PROJECT_REF (${ref}) does not match NEXT_PUBLIC_SUPABASE_URL (${appUrl}).`,
+  );
+  process.exit(1);
+}
 const DIR = path.resolve("supabase/email-templates");
 
 // type -> { file, subject }. Subjects match each template's header comment.
 const TEMPLATES = {
-  invite: { file: "invite.html", subject: "You are invited to the PRIMA Workspace" },
-  confirmation: { file: "confirmation.html", subject: "Confirm your PRIMA Workspace email" },
-  recovery: { file: "recovery.html", subject: "Reset your PRIMA Workspace password" },
-  magic_link: { file: "magic-link.html", subject: "Your PRIMA Workspace sign-in link" },
-  email_change: { file: "email-change.html", subject: "Confirm your new PRIMA Workspace email" },
-  reauthentication: { file: "reauthentication.html", subject: "Your PRIMA verification code" },
+  invite: { file: "invite.html", subject: "You are invited to the PRIMA Rwanda Workspace" },
+  confirmation: { file: "confirmation.html", subject: "Confirm your PRIMA Rwanda Workspace email" },
+  recovery: { file: "recovery.html", subject: "Reset your PRIMA Rwanda Workspace password" },
+  magic_link: { file: "magic-link.html", subject: "Your PRIMA Rwanda Workspace sign-in link" },
+  email_change: { file: "email-change.html", subject: "Confirm your new PRIMA Rwanda Workspace email" },
+  reauthentication: { file: "reauthentication.html", subject: "Your PRIMA Rwanda verification code" },
 };
 
 const body = {};
