@@ -16,6 +16,8 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
+  // The workspace keeps the plain mark; only the public site dresses up.
+  icons: { icon: "/icon.png", apple: "/icon.png" },
   title: "PRIMA Workspace",
   description: "PRIMA Due Diligence Consult internal workspace.",
   robots: { index: false, follow: false },

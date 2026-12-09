@@ -1,10 +1,12 @@
-import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { getServices } from "@/features/content/queries";
 import { pick } from "@/features/content/types";
+import { isChristmasSeason } from "@/features/seasonal/config";
+import { Garland } from "@/features/seasonal/Garland";
+import { FestiveLogo } from "@/features/seasonal/FestiveLogo";
 import { HeaderChrome } from "./HeaderChrome";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import { MobileNav, type NavItem } from "./MobileNav";
@@ -27,8 +29,7 @@ export async function Header() {
     <HeaderChrome>
       <div className="relative mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6">
         <Link href="/" className="flex shrink-0 items-center gap-3" aria-label="PRIMA Due Diligence Consult">
-          <Image
-            src="/logo.png"
+          <FestiveLogo
             alt="PRIMA Due Diligence Consult"
             width={150}
             height={60}
@@ -82,6 +83,8 @@ export async function Header() {
           </Link>
           <MobileNav items={navItems} />
         </div>
+
+        {isChristmasSeason() ? <Garland /> : null}
       </div>
     </HeaderChrome>
   );

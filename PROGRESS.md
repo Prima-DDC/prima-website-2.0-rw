@@ -419,6 +419,21 @@ A user who lost the authenticator they enrolled was locked out with no way back:
 
 Verified: tsc, ESLint (0 warnings) and clean builds in both repos, then 17 end-to-end checks against a production build of each, driving real admin sessions and the real server action. The probe enrolls a genuine TOTP factor (computing its own codes) so there is something real to remove: the enrollment verifies, sign-in demands a second factor beforehand, the card reports it as enabled, switching it off clears every factor, the user then signs in with their password alone with no second factor demanded, the user is notified, the card falls back to "Not set up" with the switch withdrawn, a forged self-target is refused, staff are redirected away from the page, and a staff member posting a forged payload cannot clear an admin's authenticator.
 
+## Phase 29 (2026-12-09): Christmas dressing on the public site (RWANDA ONLY, FOR REVIEW)
+
+A seasonal skin for the public site, built in the Rwanda repo first so it can be looked at before Ghana gets it. Ghana is deliberately untouched.
+
+Everything hangs off `isChristmasSeason()` in `src/features/seasonal/config.ts`, which is on from 1 December to 6 January and can be forced either way with the `CHRISTMAS_THEME` environment variable ("on" or "off"). It is a server-side variable on purpose: Next inlines `NEXT_PUBLIC_` ones at build time, so an override would be baked in. Public pages are prerendered with `revalidate = 300`, so the switch takes effect on the next build or revalidation, and the season ends on its own without a deploy.
+
+- `Snowfall` drops 55 flakes down a fixed, pointer-transparent layer behind the header. Positions come from a seeded formula rather than `Math.random`, so the server and the browser agree; negative animation delays start them mid-fall so the first screen is never empty. The flakes are a soft blue, since white ones are invisible against a white page, and the whole layer is hidden under `prefers-reduced-motion`.
+- `Garland` hangs a string of 31 twinkling lights under the header, every sixth one a bauble on a longer string. Navy was dropped from the colours: it disappeared against the navy hero the garland hangs over.
+- `FestiveLogo` puts a santa hat on the logo in the header, the footer and the preloader. The hat is placed as a share of the image box rather than in pixels, so it follows the logo to whatever height each surface renders it at. Its white fur and pom use `vector-effect: non-scaling-stroke`, without which the outline is a fraction of a pixel at header size and the white vanishes into the white header.
+- The tab icon follows the season. `app/icon.png` moved to `public/icon.png` so the icon can be declared in metadata instead of by file convention, and `scripts/build-festive-icon.mjs` composes `public/icon-christmas.png` from the shield mark and the same hat artwork. The workspace keeps the plain mark.
+
+Verified: tsc, ESLint (0 warnings) and clean builds. Checked in a real browser at 1440px and at 390px, on the home, contact and footer surfaces, with screenshots: the hat sits on the shield and reads at header size, the garland hangs correctly, snow is visible over both the navy hero and white sections, and the festive favicon still reads as a hatted shield at 32px. A build with `CHRISTMAS_THEME=off` serves no snow, no garland, no hat and the plain icon.
+
+Note: the public site has a pre-existing horizontal overflow at 390px wide. It is identical with the theme off, so it is not from this change, and it has been left alone.
+
 ## Remaining manual steps (need account access)
 
 1. Push to GitHub and import into Vercel; set env vars (see README) and deploy.

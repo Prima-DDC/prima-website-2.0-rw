@@ -237,6 +237,92 @@ body {
   animation: var(--animate-grid-pan);
 }
 
+/* ------------------------------------------------------------ christmas */
+@keyframes snow-fall {
+  from {
+    transform: translate3d(0, -12vh, 0);
+  }
+  to {
+    transform: translate3d(var(--drift, 0px), 112vh, 0);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* A soft blue, because white flakes vanish against a white page. */
+.snowflake {
+  position: absolute;
+  top: 0;
+  border-radius: 9999px;
+  background: #b4d2ee;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.9);
+  animation: snow-fall linear infinite;
+  will-change: transform;
+}
+
+.garland {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -13px;
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 14px;
+  pointer-events: none;
+}
+
+.garland::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #00492b, #018f55, #00492b);
+}
+
+.garland-bulb {
+  position: relative;
+  width: 8px;
+  height: 11px;
+  margin-top: 4px;
+  border-radius: 42% 42% 50% 50% / 28% 28% 72% 72%;
+  animation: twinkle 2.6s ease-in-out infinite;
+}
+
+/* The little cap joining each light to the wire. */
+.garland-bulb::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  width: 3px;
+  height: 4px;
+  transform: translateX(-50%);
+  border-radius: 1px;
+  background: #0b3a26;
+}
+
+.garland-bauble {
+  width: 12px;
+  height: 12px;
+  margin-top: 15px;
+  border-radius: 9999px;
+}
+
+.garland-bauble::before {
+  top: -15px;
+  height: 15px;
+  width: 2px;
+}
+
 /* ------------------------------------------------------- reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -249,5 +335,9 @@ body {
   .reveal {
     opacity: 1;
     transform: none;
+  }
+  /* Falling snow is the one thing with no still version worth showing. */
+  .snowfall {
+    display: none;
   }
 }

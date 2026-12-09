@@ -9,6 +9,8 @@ import { JsonLd } from "@/features/seo/JsonLd";
 import { organizationSchema } from "@/features/seo/schemas";
 import { RegisterServiceWorker } from "@/components/RegisterServiceWorker";
 import { AuthHashHandler } from "@/features/auth/AuthHashHandler";
+import { isChristmasSeason } from "@/features/seasonal/config";
+import { Snowfall } from "@/features/seasonal/Snowfall";
 import { Footer } from "@/features/site-layout/Footer";
 import { Header } from "@/features/site-layout/Header";
 import { Preloader } from "@/features/site-layout/Preloader";
@@ -32,12 +34,20 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.primaddc.com",
-  ),
-  manifest: "/manifest.webmanifest",
-};
+export function generateMetadata(): Metadata {
+  return {
+    metadataBase: new URL(
+      process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.primaddc.com",
+    ),
+    manifest: "/manifest.webmanifest",
+    // Declared here rather than through app/icon.png, so the tab icon can
+    // follow the season.
+    icons: {
+      icon: isChristmasSeason() ? "/icon-christmas.png" : "/icon.png",
+      apple: isChristmasSeason() ? "/icon-christmas.png" : "/icon.png",
+    },
+  };
+}
 
 export default async function LocaleLayout({
   children,
@@ -66,6 +76,7 @@ export default async function LocaleLayout({
           <RegisterServiceWorker />
           <AuthHashHandler />
           <Preloader note={t("preloader")} />
+          {isChristmasSeason() ? <Snowfall /> : null}
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />

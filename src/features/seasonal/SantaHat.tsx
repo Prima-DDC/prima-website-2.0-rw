@@ -1,0 +1,58 @@
+/**
+ * Santa hat, drawn tip-left so it leans away from the wordmark. The white
+ * fur and pom carry a faint outline, without which they disappear against
+ * the white the logo sits on.
+ */
+export function SantaHat({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 146 88"
+      aria-hidden
+      focusable="false"
+      className={className}
+    >
+      <path
+        d="M130,58 C133,34 120,15 96,9 C70,2 40,9 23,22 C31,32 38,44 44,58 Z"
+        fill="#c62828"
+      />
+      <path
+        d="M23,22 C40,9 70,2 96,9 C78,13 54,24 40,42 C35,34 29,27 23,22 Z"
+        fill="#d94e4e"
+      />
+      <rect
+        x="38"
+        y="56"
+        width="98"
+        height="20"
+        rx="10"
+        fill="#ffffff"
+        stroke="#cbd5dd"
+        strokeWidth="1.6"
+        vectorEffect="non-scaling-stroke"
+      />
+      <path
+        d="M44,70 h86"
+        stroke="#e4e9ee"
+        strokeWidth="5"
+        strokeLinecap="round"
+        fill="none"
+      />
+      <circle
+        cx="19"
+        cy="23"
+        r="13"
+        fill="#ffffff"
+        stroke="#cbd5dd"
+        strokeWidth="1.6"
+        vectorEffect="non-scaling-stroke"
+      />
+      <path
+        d="M22,27 a9,9 0 0 1 -6,-11"
+        stroke="#e4e9ee"
+        strokeWidth="4"
+        strokeLinecap="round"
+        fill="none"
+      />
+    </svg>
+  );
+}

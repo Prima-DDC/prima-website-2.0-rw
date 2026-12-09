@@ -48,7 +48,7 @@ export function Preloader({ note }: { note: string }) {
           width={96}
           height={96}
           priority
-          className="h-24 w-24 animate-float object-contain"
+          className="h-24 w-auto animate-float"
         />
       </div>
       <div className="mt-6 h-1 w-44 overflow-hidden rounded-full bg-mist">
